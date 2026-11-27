@@ -7,6 +7,8 @@ services:
     environment:
       # Put your account ID after the "=": the server lets it in, and its owner can manage the server.
       - MOYO_OWNERS=
+      # The server installs each release that we sign by itself. Remove the "#" to install only when its owner asks.
+      # - MOYO_AUTO_UPDATE=off
     volumes:
       - moyo-server-data:/data
 
