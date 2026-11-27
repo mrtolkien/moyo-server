@@ -1,0 +1,14 @@
+services:
+  moyo-server:
+    image: ghcr.io/mrtolkien/moyo-server:latest
+    container_name: moyo-server
+    network_mode: host
+    restart: unless-stopped
+    environment:
+      # Put your account ID after the "=": the server lets it in, and its owner can manage the server.
+      - MOYO_OWNERS=
+    volumes:
+      - moyo-server-data:/data
+
+volumes:
+  moyo-server-data:
