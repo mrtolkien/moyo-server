@@ -9,6 +9,10 @@ services:
       - MOYO_OWNERS=
       # The server installs each release that we sign by itself. Remove the "#" to install only when its owner asks.
       # - MOYO_AUTO_UPDATE=off
+      # What each account may store: 1 GB, another size, or "none", which leaves it to the disk. A limit that an owner picks in
+      # the app stands above this one. Files stop when the disk is 90% full.
+      # - MOYO_ACCOUNT_LIMIT=50 GB
+      # - MOYO_DISK_FULL_AT=90
     volumes:
       - moyo-server-data:/data
 
